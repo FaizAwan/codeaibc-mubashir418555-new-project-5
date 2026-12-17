@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Nightshift — a dark starter page</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">Nightshift</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navMenu">Menu</button>
+    <nav class="site-nav" id="navMenu" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#start">Start</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <h1>Build your next idea on a calm, dark canvas.</h1>
+      <p>A clean starting point with a working menu, responsive layout, and accessible controls.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#start">Get started</a>
+        <a class="btn btn-ghost" href="#features">See what's inside</a>
+      </div>
+    </section>
+
+    <section class="features" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">What's inside</h2>
+      <ul class="feature-grid">
+        <li class="feature-card">
+          <h3>Design tokens</h3>
+          <p>Colours and fonts live in CSS variables, so restyling the whole page takes one edit.</p>
+        </li>
+        <li class="feature-card">
+          <h3>Responsive layout</h3>
+          <p>The grid reflows from phone to desktop, and the menu collapses into a toggle on small screens.</p>
+        </li>
+        <li class="feature-card">
+          <h3>Accessible controls</h3>
+          <p>Every link and button has a visible focus state and can be reached by keyboard.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="start" id="start" aria-labelledby="start-title">
+      <h2 id="start-title">Start building</h2>
+      <p>Edit <code>index.html</code> to add your own sections, or ask me what to build next and I'll extend this page.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Nightshift — a starter page. Replace this footer with your own links.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
